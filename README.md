@@ -1,23 +1,23 @@
 # Cześć, tu Paweł Antoni Małecki 👋
 
 <!-- XP-START -->
-## 🧑‍💻 Poziom programisty: 18
+## 🧑‍💻 Poziom programisty: 23
 
-`█████████░░░░░░░░░░░` 2527/5481 XP do następnego poziomu
-Łącznie zdobyte XP: **24079**
+`███████████████░░░░░` 12928/16722 XP do następnego poziomu
+Łącznie zdobyte XP: **79456**
 
 ### XP wg języka
 
 | Język | XP |
 |---|---|
-| TypeScript | 11201 XP |
-| Python | 5189 XP |
-| Inne | 4198 XP |
+| TypeScript | 36835 XP |
+| Python | 34568 XP |
+| Inne | 4464 XP |
 | Markdown | 1912 XP |
 | YAML | 1330 XP |
-| CSS | 124 XP |
+| CSS | 208 XP |
 | Shell | 76 XP |
-| HTML | 49 XP |
+| HTML | 63 XP |
 <!-- XP-END -->
 
 ---
